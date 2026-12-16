@@ -64,8 +64,5 @@ def in_tiep():
     hang_doi.pop(0)
     giay_con -= so_trang
 
-    return tien_in
-
-
 if __name__ == "__main__":
     print("Hàng đợi in phòng máy")
