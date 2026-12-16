@@ -59,6 +59,12 @@ def in_tiep():
 
     if giay_con < so_trang:
         return -1
+    tien_in = so_trang * GIA_TRANG
+
+    hang_doi.pop(0)
+    giay_con -= so_trang
+
+    return tien_in
 
 
 if __name__ == "__main__":
