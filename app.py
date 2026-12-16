@@ -29,6 +29,23 @@ def xem_hang_doi():
         print("Ma sinh vien:", lenh["ma_sv"])
         print("So trang:", lenh["so_trang"])
         print("--------------------")
+def xem_hang_doi():
+    tong_so_trang = 0
+
+    for i, lenh in enumerate(hang_doi, start=1):
+        print("So thu tu:", i)
+        print("Ma sinh vien:", lenh["ma_sv"])
+        print("So trang:", lenh["so_trang"])
+        print("--------------------")
+
+        tong_so_trang += lenh["so_trang"]
+
+    if len(hang_doi) == 0:
+        print("Hang doi dang trong.")
+
+    print("Tong so trang dang cho:", tong_so_trang)
+
+    return tong_so_trang
 
 
 def in_tiep():
