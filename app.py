@@ -24,7 +24,11 @@ def gui_lenh_in(ma_sv, so_trang):
     return True
 
 def xem_hang_doi():
-    pass
+    for i, lenh in enumerate(hang_doi, start=1):
+        print("So thu tu:", i)
+        print("Ma sinh vien:", lenh["ma_sv"])
+        print("So trang:", lenh["so_trang"])
+        print("--------------------")
 
 
 def in_tiep():
