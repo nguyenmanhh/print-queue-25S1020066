@@ -49,7 +49,16 @@ def xem_hang_doi():
 
 
 def in_tiep():
-    pass
+    global giay_con
+
+    if len(hang_doi) == 0:
+        return -1
+
+    lenh = hang_doi[0]
+    so_trang = lenh["so_trang"]
+
+    if giay_con < so_trang:
+        return -1
 
 
 if __name__ == "__main__":
